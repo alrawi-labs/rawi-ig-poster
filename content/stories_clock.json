@@ -1972,11 +1972,13 @@
   {
     "id": "stories_test_your_turkish",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792926737/rawi_generator/stories_test_your_turkish_1792926736515.jpg"
-    ]
+    ],
+    "posted_at": "2026-11-29T19:00:54.567+03:00",
+    "posted_media_id": "18123219797098674"
   },
   {
     "id": "stories_test_your_turkish",
