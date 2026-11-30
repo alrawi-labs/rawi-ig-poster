@@ -278,12 +278,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تُنهي إقامتك وتغادر الفندق 🧾\nTürkçe öğren: Otelden çıkış işlemleri\n\nمحادثة تركية يومية مترجمة، تتعلم منها حساب الإقامة والدفعة المقدمة وطلب التاكسي:\n▪ Kalan bin yüz lira = المتبقي ألف ومئة ليرة\n▪ Taksi çağırayım mı? = هل أطلب لك سيارة أجرة؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #الفندق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791835606/otel-cikis-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364939/otel-cikis-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-11-30T20:30:47.220+03:00",
+    "posted_media_id": "18107026478352474"
   },
   {
     "id": "conversation",
