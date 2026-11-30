@@ -407,7 +407,7 @@
   },
   {
     "id": "word_of_day",
-    "state": "pending",
+    "state": "posted",
     "caption": "كلمة اليوم: Sessiz\n المعنى: هادئ / صامت\n المستوى: A2\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelime",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692809/rawi_generator/word_of_day_cover_1792692806695_0.jpg",
@@ -420,7 +420,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692830/rawi_generator/word_of_day_question_1792692821160_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692833/rawi_generator/word_of_day_answer_1792692821160_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692835/rawi_generator/word_of_day_closed_1792692821160_4.jpg"
-    ]
+    ],
+    "posted_at": "2026-11-30T09:00:54.282+03:00",
+    "posted_media_id": "18048806279632756"
   },
   {
     "id": "word_of_day",
