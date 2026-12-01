@@ -290,12 +290,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تتحدث مع جارك عن عطل المصعد وتقسمان التكلفة 🛗\nTürkçe öğren: Asansör arızası ve ortak masraf\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن موعد الفني وحساب نصيب كل شقة:\n▪ Asansör yine bozuk = المصعد معطل مجدداً\n▪ Daire başı elli lira = خمسون ليرة لكل شقة\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #السكن_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791895034/muasere-08.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364808/muasere-08.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-01T11:00:52.540+03:00",
+    "posted_media_id": "17970587562229538"
   },
   {
     "id": "conversation",
