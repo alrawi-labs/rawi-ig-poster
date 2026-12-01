@@ -426,7 +426,7 @@
   },
   {
     "id": "word_of_day",
-    "state": "pending",
+    "state": "posted",
     "caption": "كلمة اليوم: Zor\n المعنى: صعب\n المستوى: A1\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelime",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692838/rawi_generator/word_of_day_cover_1792692835881_0.jpg",
@@ -439,7 +439,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692857/rawi_generator/word_of_day_question_1792692848368_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692859/rawi_generator/word_of_day_answer_1792692848368_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692862/rawi_generator/word_of_day_closed_1792692848368_4.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-01T13:01:00.554+03:00",
+    "posted_media_id": "18124309223005647"
   },
   {
     "id": "word_of_day",
