@@ -302,12 +302,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تطلب الطعام وتطلب الحساب في المطعم 🍽️\nTürkçe öğren: Lokantada sipariş ve hesap\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها الطلب وحساب الفاتورة:\n▪ Hesap alabilir miyim? = هل يمكنني الحصول على الحساب؟\n▪ Eline sağlık = سلمت يداك\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #المطعم_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791840554/restoran-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365146/restoran-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-02T12:00:58.550+03:00",
+    "posted_media_id": "17957033574343731"
   },
   {
     "id": "conversation",
