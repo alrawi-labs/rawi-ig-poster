@@ -314,12 +314,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تطلب غسيل السجاد من البيت 🧼\nTürkçe öğren: Halı yıkamada\n\nمحادثة تركية يومية مترجمة، تتعلم منها المساحة والسعر وخدمة التوصيل:\n▪ Metrekaresi elli lira = المتر المربع بخمسين ليرة\n▪ Servis ücreti = رسوم التوصيل\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #عبارات_تركية_مفيدة",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791831297/hali-yikama-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364387/hali-yikama-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-03T14:00:57.955+03:00",
+    "posted_media_id": "17900192739682713"
   },
   {
     "id": "conversation",
