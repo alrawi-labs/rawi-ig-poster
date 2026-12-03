@@ -464,7 +464,7 @@
   },
   {
     "id": "word_of_day",
-    "state": "pending",
+    "state": "posted",
     "caption": "كلمة اليوم: Sağlıklı\n المعنى: صحّي / سليم\n المستوى: A2\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelime",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692891/rawi_generator/word_of_day_cover_1792692888399_0.jpg",
@@ -477,7 +477,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692911/rawi_generator/word_of_day_question_1792692902525_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692914/rawi_generator/word_of_day_answer_1792692902525_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692917/rawi_generator/word_of_day_closed_1792692902525_4.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-03T11:00:53.464+03:00",
+    "posted_media_id": "17960071284324400"
   },
   {
     "id": "word_of_day",
