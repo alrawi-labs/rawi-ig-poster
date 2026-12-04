@@ -326,12 +326,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تسأل جارك عن موعد جمع القمامة وفرز النفايات ♻️\nTürkçe öğren: Çöp saati ve geri dönüşüm\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن مواعيد جمع القمامة وحاويات الفرز:\n▪ Akşam sekizle dokuz arası alıyorlar = يجمعونها مساءً بين الثامنة والتاسعة\n▪ Cam ve plastik için ayrı konteyner var mı? = هل توجد حاوية منفصلة للزجاج والبلاستيك؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #البيت_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791895314/muasere-09.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364816/muasere-09.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-04T15:30:46.573+03:00",
+    "posted_media_id": "17947171515392412"
   },
   {
     "id": "conversation",
