@@ -23,12 +23,14 @@
   },
   {
     "id": "situation",
-    "state": "pending",
+    "state": "posted",
     "caption": "💬 موقف اليوم | المستوى A1\n \n كيف تجيب بالتركية؟ فكّر قليلاً ثم افتح الشريحة التالية ✅\n اكتب إجابتك في التعليقات 👇\n \n 💾 احفظ المنشور للمراجعة\n \n #تعلم_التركية #اللغة_التركية #مواقف_تركية #تركي_للعرب",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792878577/rawi_generator/situation_cover_1792878573756_0.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792878583/rawi_generator/situation_answer_1792878573756_1.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-05T09:00:51.562+03:00",
+    "posted_media_id": "18393348052229721"
   },
   {
     "id": "situation",
