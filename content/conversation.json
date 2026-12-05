@@ -338,12 +338,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تتعلم خطوات Git للعمل الجماعي 🔀\nTürkçe öğren: Grup projesinde Git kullanımı\n\nمحادثة تركية يومية مترجمة، تتعلم منها استنساخ المستودع وإنشاء فرع وإرسال التعديلات:\n▪ Önce depoyu klonlayın = استنسخ المستودع أولاً\n▪ Önce ekleyin, sonra kaydedin, sonra gönderin = أضفها أولاً، ثم احفظها، ثم أرسلها\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #البرمجة_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791912650/bilgisayar-04.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363862/bilgisayar-04.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-05T14:30:55.733+03:00",
+    "posted_media_id": "17869915794678552"
   },
   {
     "id": "conversation",
