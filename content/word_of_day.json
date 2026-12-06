@@ -483,7 +483,7 @@
   },
   {
     "id": "word_of_day",
-    "state": "pending",
+    "state": "posted",
     "caption": "كلمة اليوم: Güvenli\n المعنى: آمن\n المستوى: B1\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelime",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692919/rawi_generator/word_of_day_cover_1792692916942_0.jpg",
@@ -496,7 +496,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692939/rawi_generator/word_of_day_question_1792692930318_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692942/rawi_generator/word_of_day_answer_1792692930318_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792692945/rawi_generator/word_of_day_closed_1792692930318_4.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-06T14:00:51.681+03:00",
+    "posted_media_id": "18107136068633918"
   },
   {
     "id": "word_of_day",
