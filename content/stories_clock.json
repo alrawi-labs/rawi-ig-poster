@@ -2017,11 +2017,13 @@
   {
     "id": "stories_test_your_turkish",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792926748/rawi_generator/stories_test_your_turkish_1792926746960.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-07T18:00:56.764+03:00",
+    "posted_media_id": "17992294020088652"
   },
   {
     "id": "stories_test_your_turkish",
