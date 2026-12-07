@@ -31,7 +31,7 @@
   },
   {
     "id": "colloquial_usage",
-    "state": "pending",
+    "state": "posted",
     "caption": "Bu cümleyi bilen kişi arkasındaki olayı merak eder.",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700264/rawi_generator/colloquial_usage_cover_1792700261191_0.jpg",
@@ -40,7 +40,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700275/rawi_generator/colloquial_usage_word_meanings_1792700261191_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700279/rawi_generator/colloquial_usage_conversation_1792700261191_4.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700283/rawi_generator/colloquial_usage_save_cta_1792700280366_0.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-07T20:00:58.457+03:00",
+    "posted_media_id": "18156871576558114"
   },
   {
     "id": "colloquial_usage",
