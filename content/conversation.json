@@ -350,12 +350,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشتري السمك الطازج من بائع السمك 🐟\nTürkçe öğren: Balıkçıda alışveriş\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن النوع والسعر وطلب التنظيف:\n▪ Bugün hangi balık taze? = أي سمك طازج اليوم؟\n▪ Temizleyip fileto yapar mısınız? = هل تنظفه وتقطعه شرائح؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #الطعام_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791825226/balikci-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363785/balikci-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-07T13:30:45.643+03:00",
+    "posted_media_id": "18090472724339712"
   },
   {
     "id": "conversation",
