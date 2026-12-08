@@ -362,12 +362,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تحجز موعداً في صالون الحلاقة النسائي 💇\nTürkçe öğren: Kuaförde randevu alma\n\nمحادثة تركية يومية مترجمة، تتعلم منها حجز الموعد والسؤال عن السعر والمدة:\n▪ Randevu istiyorum = أريد موعداً\n▪ Ne kadar sürer? = كم يستغرق؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #عبارات_تركية_مفيدة",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791825529/kuafor-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364599/kuafor-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-08T10:30:54.619+03:00",
+    "posted_media_id": "17964817911017960"
   },
   {
     "id": "conversation",
