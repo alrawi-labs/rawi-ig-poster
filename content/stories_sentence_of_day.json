@@ -277,11 +277,13 @@
   {
     "id": "stories_sentence_of_day",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792880398/rawi_generator/stories_sentence_of_day_1792880392377.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-08T13:00:57.731+03:00",
+    "posted_media_id": "17999771570843689"
   },
   {
     "id": "stories_sentence_of_day",
