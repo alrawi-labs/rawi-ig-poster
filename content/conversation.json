@@ -374,12 +374,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تطلب من كافتيريا الجامعة وتحسب الخصم 🥪\nTürkçe öğren: Üniversite kantininde sipariş\n\nمحادثة تركية يومية مترجمة، تتعلم منها كيف تطلب وتسأل عن خصم الطلاب وتحسب الباقي:\n▪ Bir tost ve iki çay alabilir miyim? = هل أستطيع أخذ توست وكوبي شاي؟\n▪ Öğrenci indirimi var mı? = هل هناك خصم للطلاب؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #المقصف_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791910983/universite-05.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365744/universite-05.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-09T18:30:47.094+03:00",
+    "posted_media_id": "18081771755738297"
   },
   {
     "id": "conversation",
