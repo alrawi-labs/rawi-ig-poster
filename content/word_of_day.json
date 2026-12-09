@@ -540,7 +540,7 @@
   },
   {
     "id": "word_of_day",
-    "state": "pending",
+    "state": "posted",
     "caption": "كلمة اليوم: Fırsat\n المعنى: فرصة\n المستوى: B1\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelime",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693004/rawi_generator/word_of_day_cover_1792693002037_0.jpg",
@@ -553,7 +553,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693026/rawi_generator/word_of_day_question_1792693017994_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693028/rawi_generator/word_of_day_answer_1792693017994_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693031/rawi_generator/word_of_day_closed_1792693017994_4.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-09T10:00:55.952+03:00",
+    "posted_media_id": "17990808306093983"
   },
   {
     "id": "word_of_day",
