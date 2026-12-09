@@ -49,7 +49,7 @@
   },
   {
     "id": "translation_test",
-    "state": "pending",
+    "state": "question_posted",
     "caption": "اختبار ترجمة 🇹🇷\n المستوى: B2\n \n ترجم الجملة التركية إلى العربية ✍️\n اكتب ترجمتك في التعليقات، والإجابة بعد ساعة 👇\n \n #تعلم_التركية #اللغة_التركية #Türkçe #çeviri",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792706505/rawi_generator/translation_test_question_1792706501574_0.jpg"
@@ -57,7 +57,9 @@
     "answerCaption": "الإجابة الصحيحة ✅\n المستوى: B2\n \n 🇹🇷 Hükümet enflasyonu düşürmek için yeni önlemler açıkladı.\n أعلنت الحكومة إجراءات جديدة لخفض التضخم.\n \n هل كانت ترجمتك صحيحة؟ اكتب لنا في التعليقات 👇\n \n #تعلم_التركية #اللغة_التركية #Türkçe #çeviri",
     "answerUrls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792706507/rawi_generator/translation_test_answer_1792706501574_1.jpg"
-    ]
+    ],
+    "question_posted_at": "2026-12-09T15:00:59.179+03:00",
+    "question_posted_media_id": "18102576389670837"
   },
   {
     "id": "translation_test",
