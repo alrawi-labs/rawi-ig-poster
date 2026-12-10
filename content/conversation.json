@@ -386,12 +386,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف توزعون مهام المشروع الجماعي وتحسبون المدة 👥\nTürkçe öğren: Grup projesinde iş bölümü\n\nمحادثة تركية يومية مترجمة، تتعلم منها توزيع الأجزاء وحساب الأيام وتحديد الاجتماعات:\n▪ Proje için iş bölümünü yapalım mı? = هل نوزّع المهام للمشروع؟\n▪ Her akşam kısa bir toplantı yapalım = لنعقد كل مساء اجتماعاً قصيراً\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #البرمجة_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791913375/bilgisayar-10.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363920/bilgisayar-10.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-10T11:30:43.550+03:00",
+    "posted_media_id": "18110078141344201"
   },
   {
     "id": "conversation",
