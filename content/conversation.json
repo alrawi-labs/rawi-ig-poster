@@ -398,12 +398,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشتري البهارات وتحسب الأوزان والأسعار 🌶️\nTürkçe öğren: Pazarda baharat alışverişi\n\nمحادثة تركية يومية مترجمة، تتعلم منها الطلب بالغرام وجمع الأسعار وأخذ الباقي:\n▪ Yüz gram kırmızı biber, elli gram kimyon = مئة غرام فلفل أحمر، وخمسون غراماً كمّون\n▪ Toplam elli lira, değil mi? = المجموع خمسون ليرة، أليس كذلك؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #التسوق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791913770/pazar-05.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365053/pazar-05.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-11T16:00:53.254+03:00",
+    "posted_media_id": "17918237370287571"
   },
   {
     "id": "conversation",
