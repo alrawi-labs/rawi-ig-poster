@@ -410,12 +410,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: ماذا تقول عندما تعلق بطاقتك في الصراف 🏦\nTürkçe öğren: Kartım ATM'de kaldı\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها طلب المساعدة في البنك:\n▪ Kartım ATM'de kaldı = بطاقتي علقت في الصراف الآلي\n▪ Şifrenizi yenileyebilirsiniz = يمكنك تجديد رقمك السري\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #البنك_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791840162/banka-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363794/banka-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-12T14:30:41.410+03:00",
+    "posted_media_id": "17921521896493083"
   },
   {
     "id": "conversation",
