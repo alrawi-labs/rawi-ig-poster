@@ -18,7 +18,7 @@
   },
   {
     "id": "tips",
-    "state": "pending",
+    "state": "posted",
     "caption": "أكثر خطأ يقع فيه متعلمو التركية من العرب: وضع الفعل في بداية الجملة.\n \n في التركية الفعل يأتي في الآخر تقريباً دائماً، والترتيب المعتاد: الوقت ثم المفعول ثم الفعل.\n \n مرّر الصور وشاهد الأمثلة، ثم اكتب جملتك في التعليقات 👇\n \n #تعلم_التركية #اللغة_التركية #تركي #Türkçe",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790019/rawi_generator/tips_cover_1792790016071_0.jpg",
@@ -29,7 +29,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790034/rawi_generator/tips_content_1792790032276_0.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790037/rawi_generator/tips_example_1792790032276_1.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790040/rawi_generator/tips_content_1792790032276_2.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-12T09:00:51.236+03:00",
+    "posted_media_id": "17981054352148415"
   },
   {
     "id": "tips",
