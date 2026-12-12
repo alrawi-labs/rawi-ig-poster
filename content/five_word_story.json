@@ -80,13 +80,15 @@
   {
     "id": "five_word_story",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1793039208/rawi_generator/five_word_story_1793039204368.jpg"
     ],
     "row": 8,
-    "source": "five_word"
+    "source": "five_word",
+    "posted_at": "2026-12-12T12:30:42.579+03:00",
+    "posted_media_id": "18004652406031826"
   },
   {
     "id": "five_word_story",
