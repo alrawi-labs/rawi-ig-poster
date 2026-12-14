@@ -422,12 +422,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تطلب الطعام في المطعم خطوة بخطوة 🍽️\nTürkçe öğren: Restoranda sipariş verme\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها كيف تطلب المشروبات والأطباق وتحدد طريقة التقديم:\n▪ Merhaba, menüyü görebilir miyiz? = مرحباً، هل يمكننا رؤية القائمة؟\n▪ Bir ayran ve bir su lütfen. = عيران وماء من فضلك.\n▪ Hayır, acı olmasın lütfen. = لا، بدون حار من فضلك.\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #المطاعم_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791890574/restoran-03.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365162/restoran-03.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-14T21:00:52.304+03:00",
+    "posted_media_id": "18039794462911661"
   },
   {
     "id": "conversation",
