@@ -434,12 +434,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشرح قصة الشعر للحلاق 💈\nTürkçe öğren: Berberde saç kesimi tarif etme\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها كيف تصف القصة المطلوبة وتتعامل مع تفاصيل اللحية:\n▪ Merhaba, saç kestirmek istiyorum. = مرحباً، أريد قص شعري.\n▪ Yanlar kısa, üst biraz uzun kalsın. = الجوانب قصيرة والأعلى أطول قليلاً.\n▪ Çok kısa kesmeyin, olur mu? = لا تقصه قصيراً جداً، حسناً؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #الحلاق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791890938/berber-02.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363838/berber-02.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-15T13:00:54.000+03:00",
+    "posted_media_id": "18660460657015565"
   },
   {
     "id": "conversation",
