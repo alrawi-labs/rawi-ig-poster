@@ -46,7 +46,7 @@
   },
   {
     "id": "difference_tow_words",
-    "state": "pending",
+    "state": "posted",
     "caption": "ما الفرق بين Gitmek و Gelmek في اللغة التركية؟ 🇹🇷\n \n 🔹 Gitmek = يذهب\n 🔹 Gelmek = يأتي\n \n جرّب الاختبار في آخر الصور 👇 واكتب إجابتك في التعليقات!\n 💾 احفظ المنشور للمراجعة وشاركه مع من يتعلم التركية.\n \n #تعلم_التركية #اللغة_التركية #تركي #Türkçe #A1",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792762829/rawi_generator/difference_tow_words_cover_1792762825721_0.jpg",
@@ -55,7 +55,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792762839/rawi_generator/difference_tow_words_meaning2_1792762825721_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792762842/rawi_generator/difference_tow_words_self_test_1792762825721_4.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792762846/rawi_generator/difference_tow_words_answer_1792762841748_0.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-15T20:00:55.121+03:00",
+    "posted_media_id": "18114028910247072"
   },
   {
     "id": "difference_tow_words",
