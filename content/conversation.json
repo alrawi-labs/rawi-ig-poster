@@ -446,12 +446,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تسجّل موعدك في المستشفى 🏥\nTürkçe öğren: Hastanede kayıt ve randevu\n\nمحادثة تركية يومية مترجمة، تتعلم منها التسجيل والسؤال عن العيادة والانتظار:\n▪ Saat on birde randevum var = لدي موعد في الحادية عشرة\n▪ Poliklinik ikinci katta = العيادة في الطابق الثاني\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\nℹ️ هذا الفيديو للتعلّم اللغوي فقط وليس نصيحة طبية.\nBu video dil öğrenimi içindir, tıbbi tavsiye değildir.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #المستشفى_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791822241/hastane-02.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364407/hastane-02.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-16T19:00:59.807+03:00",
+    "posted_media_id": "18342911236260574"
   },
   {
     "id": "conversation",
