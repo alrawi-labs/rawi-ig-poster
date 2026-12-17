@@ -458,12 +458,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشتري اللحم والدجاج من الجزار 🥩\nTürkçe öğren: Kasaptan et alışverişi\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن الأسعار وحساب المجموع وأخذ الباقي:\n▪ Bir kilo kıyma alabilir miyim? = هل أستطيع أخذ كيلو لحم مفروم؟\n▪ Kıymayı iki kere çekeyim mi? = هل أفرم اللحم مرتين؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #السوق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791913869/pazar-06.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365065/pazar-06.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-17T17:30:45.061+03:00",
+    "posted_media_id": "17914321458599159"
   },
   {
     "id": "conversation",
