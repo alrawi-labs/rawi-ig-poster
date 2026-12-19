@@ -482,12 +482,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تتطوع في تجهيز طرود المساعدة الغذائية وتحسب التكلفة 📦\nTürkçe öğren: Yardım kolisi hazırlama\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن المحتويات والأسعار وحساب المتبقي:\n▪ Yardım kolisi için gönüllü olarak geldim = جئت متطوعاً لتجهيز طرود المساعدة\n▪ Yirmi koli üç bin lira eder = عشرون طرداً بثلاثة آلاف ليرة\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #التطوع_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791891436/cami-14.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363981/cami-14.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-19T14:30:58.661+03:00",
+    "posted_media_id": "18116430182230247"
   },
   {
     "id": "conversation",
