@@ -16,7 +16,7 @@
   },
   {
     "id": "popular_proverbs",
-    "state": "pending",
+    "state": "posted",
     "caption": "مثل تركي مشهور 🇹🇷\n \n «Damlaya damlaya göl olur»\n \n معناه الحرفي: قطرة بعد قطرة تصبح بحيرة\n \n الأشياء الصغيرة إذا تراكمت مع الوقت صارت كبيرة، سواء كان ذلك مالاً أو علماً أو جهداً.\n \n في أي موقف ممكن تستعمله؟ شاركونا في التعليقات 👇\n \n #تعلم_التركية #اللغة_التركية #أمثال_تركية #Türkçe",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790729/rawi_generator/popular_proverbs_cover_1792790727117_0.jpg",
@@ -25,7 +25,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790737/rawi_generator/popular_proverbs_example_1792790727117_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790740/rawi_generator/popular_proverbs_cta_1792790727117_4.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792790743/rawi_generator/popular_proverbs_last_1792790740988_0.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-20T20:00:52.952+03:00",
+    "posted_media_id": "18094926857250904"
   },
   {
     "id": "popular_proverbs",
