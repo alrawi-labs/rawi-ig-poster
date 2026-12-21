@@ -494,12 +494,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تسأل عن الصراف الآلي وتسحب المال 🏧\nTürkçe öğren: ATM bulma ve para çekme\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها كيف تسأل عن الصراف الآلي وتتبع خطوات السحب:\n▪ Pardon, yakınlarda bir ATM var mı? = عفواً، هل يوجد صراف آلي قريب؟\n▪ Tamam. Kartı nereye takıyorum? = حسناً. أين أُدخل البطاقة؟\n▪ Para çekme seçeneğine basın. = اضغط على خيار سحب المبلغ.\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #البنوك_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791888577/sokak-atm-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365236/sokak-atm-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-21T15:31:05.973+03:00",
+    "posted_media_id": "18131658067656419"
   },
   {
     "id": "conversation",
