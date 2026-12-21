@@ -354,11 +354,13 @@
   {
     "id": "stories_clock",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792926034/rawi_generator/stories_clock_1792926033600.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-21T10:00:58.488+03:00",
+    "posted_media_id": "18168208015496836"
   },
   {
     "id": "stories_clock",
