@@ -46,7 +46,7 @@
   },
   {
     "id": "colloquial_usage",
-    "state": "pending",
+    "state": "posted",
     "caption": "تعبير عراقي نادر ومثير للاهتمام\n لا تخليني أفتحها وياك، لأن إذا فتحتها ما راح أسدها\n بالتركية: Bana o konuyu açtırma; açarsam bir daha kapatmam.\n \n #تعلم_العربية #اللهجة_العراقية #IraqiArabic #تعلم_التركية #Türkçe",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700286/rawi_generator/colloquial_usage_cover_1792700283451_0.jpg",
@@ -55,7 +55,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700298/rawi_generator/colloquial_usage_word_meanings_1792700283451_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700301/rawi_generator/colloquial_usage_conversation_1792700283451_4.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792700304/rawi_generator/colloquial_usage_save_cta_1792700301598_0.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-21T20:01:00.389+03:00",
+    "posted_media_id": "17914921320674561"
   },
   {
     "id": "colloquial_usage",
