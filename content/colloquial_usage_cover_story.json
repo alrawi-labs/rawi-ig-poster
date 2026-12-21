@@ -41,13 +41,15 @@
   {
     "id": "colloquial_usage_cover_story",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1793038773/rawi_generator/colloquial_usage_cover_story_1793038769845.jpg"
     ],
     "row": 5,
-    "source": "colloquial_usage"
+    "source": "colloquial_usage",
+    "posted_at": "2026-12-21T20:30:49.502+03:00",
+    "posted_media_id": "18130788190910561"
   },
   {
     "id": "colloquial_usage_cover_story",
