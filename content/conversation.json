@@ -506,12 +506,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تخطّط لغرس الشتلات في ساحة الجامع وتحسب الكلفة 🌳\nTürkçe öğren: Cami avlusuna fidan dikme\n\nمحادثة تركية يومية مترجمة، تتعلم منها الاتفاق على العدد والسعر والموعد:\n▪ Avluya fidan dikmek istiyoruz = نريد غرس شتلات في الساحة\n▪ Fidan başı seksen lira = الشتلة بثمانين ليرة\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #الجامع_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791891594/cami-16.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363999/cami-16.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-22T14:30:47.339+03:00",
+    "posted_media_id": "18003520673825762"
   },
   {
     "id": "conversation",
