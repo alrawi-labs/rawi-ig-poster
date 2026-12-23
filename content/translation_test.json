@@ -65,7 +65,7 @@
   },
   {
     "id": "translation_test",
-    "state": "pending",
+    "state": "question_posted",
     "caption": "اختبار ترجمة 🇹🇷\n المستوى: C1\n \n ترجم الجملة التركية إلى العربية ✍️\n اكتب ترجمتك في التعليقات، والإجابة بعد ساعة 👇\n \n #تعلم_التركية #اللغة_التركية #Türkçe #çeviri",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792706511/rawi_generator/translation_test_question_1792706507517_0.jpg"
@@ -73,7 +73,9 @@
     "answerCaption": "الإجابة الصحيحة ✅\n المستوى: C1\n \n 🇹🇷 Bu çalışmanın bulguları, önceki varsayımlarımızı ciddi biçimde sorguluyor.\n تضع نتائج هذه الدراسة افتراضاتنا السابقة موضع تساؤل جدي.\n \n هل كانت ترجمتك صحيحة؟ اكتب لنا في التعليقات 👇\n \n #تعلم_التركية #اللغة_التركية #Türkçe #çeviri",
     "answerUrls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792706513/rawi_generator/translation_test_answer_1792706507517_1.jpg"
-    ]
+    ],
+    "question_posted_at": "2026-12-23T15:00:55.180+03:00",
+    "question_posted_media_id": "18002048961023217"
   },
   {
     "id": "translation_test",
