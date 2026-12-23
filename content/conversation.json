@@ -518,12 +518,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشترك في النادي الرياضي 🏋️\nTürkçe öğren: Spor salonuna üye olma\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها السؤال عن الاشتراك والأسعار وأوقات العمل:\n▪ Üç aylık üyelik = اشتراك ثلاثة أشهر\n▪ Salon kaça kadar açık? = حتى أي ساعة يعمل النادي؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #الرياضة_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791844606/spor-salonu-02.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365573/spor-salonu-02.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-23T18:30:47.555+03:00",
+    "posted_media_id": "18086340416345353"
   },
   {
     "id": "conversation",
