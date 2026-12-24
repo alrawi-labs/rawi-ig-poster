@@ -244,11 +244,13 @@
   {
     "id": "stories_exam_of_day",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792923611/rawi_generator/stories_exam_of_day_1792923610398.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-24T22:00:55.073+03:00",
+    "posted_media_id": "18076509671512084"
   },
   {
     "id": "stories_exam_of_day",
