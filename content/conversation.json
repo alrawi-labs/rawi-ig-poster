@@ -530,12 +530,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تدعو صديقك لمباراة كرة قدم وتقسمان أجرة الملعب ⚽\nTürkçe öğren: Halı saha maçı organizasyonu\n\nمحادثة تركية يومية مترجمة، تتعلم منها تحديد الموعد وتقسيم التكلفة على اللاعبين:\n▪ Perşembe halı saha maçı var, siz de gelir misiniz? = هناك مباراة كرة قدم يوم الخميس، هل تأتي؟\n▪ Saha ücreti ne kadar? = كم أجرة الملعب؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #كرة_القدم",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791892544/arkadaslik-06.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363685/arkadaslik-06.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-24T12:00:59.737+03:00",
+    "posted_media_id": "18150171091591576"
   },
   {
     "id": "conversation",
