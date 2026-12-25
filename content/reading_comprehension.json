@@ -73,7 +73,7 @@
   },
   {
     "id": "reading_comprehension",
-    "state": "pending",
+    "state": "posted",
     "caption": "📝 اختبار قراءة كامل (B1 • متوسط)\n \n اقرأ النص التركي بتمعّن ثم أجب عن 5 أسئلة. خذ وقتك ولا تنظر إلى الإجابات قبل أن تنتهي ⏱️\n \n ✅ الإجابات الصحيحة في الشريحة الأخيرة قبل الختام\n ✍️ اكتب إجاباتك في التعليقات (مثال: 1-A, 2-C ...) وأخبرنا كم حصلت!\n \n 💾 احفظ المنشور للمراجعة وشاركه مع صديق يتعلم التركية\n \n #تعلم_التركية #اللغة_التركية #اختبار_تركي #Türkçe #OkumaAnlama #B1",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792761398/rawi_generator/reading_comprehension_cover_1792761393471_0.jpg",
@@ -85,7 +85,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792761417/rawi_generator/reading_comprehension_question_1792761410508_1.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792761420/rawi_generator/reading_comprehension_answer_list_1792761410508_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792761423/rawi_generator/reading_comprehension_cta_1792761410508_3.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-25T13:00:57.279+03:00",
+    "posted_media_id": "17921609142558630"
   },
   {
     "id": "reading_comprehension",
