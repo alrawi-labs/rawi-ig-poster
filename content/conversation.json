@@ -542,12 +542,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشتري من السوبرماركت وتدفع نقداً 🛒\nTürkçe öğren: Markette alışveriş ve ödeme\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها الأسعار والدفع والباقي:\n▪ Poşet alabilir miyim? = هل يمكنني شراء كيس؟\n▪ Fişinizi de vereyim = وسأعطيك الفاتورة أيضاً\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #التسوق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791846196/market-03.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364706/market-03.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-25T10:30:44.283+03:00",
+    "posted_media_id": "18117271199293758"
   },
   {
     "id": "conversation",
