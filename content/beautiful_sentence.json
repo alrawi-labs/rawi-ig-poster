@@ -33,7 +33,7 @@
   },
   {
     "id": "beautiful_sentence",
-    "state": "pending",
+    "state": "posted",
     "caption": "جمل تركية للحياة اليومية 🇹🇷\n المستوى: A2\n الموضوع: restoran\n \n 1. İki kişilik masa var mı?\n هل توجد طاولة لشخصين؟\n \n 2. Menüye bakabilir miyim?\n هل يمكنني النظر في القائمة؟\n \n 3. Hesap, lütfen.\n الحساب من فضلك.\n \n 4. Eline sağlık, çok güzel olmuş.\n تسلم يداك، كان لذيذاً جداً.\n \n 5. Afiyet olsun!\n بالهناء والشفاء!\n \n #تعلم_التركية #اللغة_التركية #Türkçe #günlükcümleler",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792701818/rawi_generator/beautiful_sentence_cover_1792701814893_0.jpg",
@@ -43,7 +43,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792701830/rawi_generator/beautiful_sentence_word_meanings_1792701814893_4.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792701832/rawi_generator/beautiful_sentence_word_meanings_1792701829808_0.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792701835/rawi_generator/beautiful_sentence_save_cta_1792701829808_1.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-26T09:00:56.190+03:00",
+    "posted_media_id": "18138090802825114"
   },
   {
     "id": "beautiful_sentence",
