@@ -2127,11 +2127,13 @@
   {
     "id": "stories_test_your_turkish",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792926769/rawi_generator/stories_test_your_turkish_1792926768273.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-27T19:01:00.009+03:00",
+    "posted_media_id": "18110470508555302"
   },
   {
     "id": "stories_test_your_turkish",
