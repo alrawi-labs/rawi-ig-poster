@@ -778,7 +778,7 @@
   },
   {
     "id": "word_of_day",
-    "state": "pending",
+    "state": "posted",
     "caption": "كلمة اليوم: Çalışmak\n المعنى: يعمل / يدرس / يجتهد\n المستوى: A1\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelime",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693372/rawi_generator/word_of_day_cover_1792693368592_0.jpg",
@@ -790,7 +790,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693395/rawi_generator/word_of_day_question_1792693386966_1.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693399/rawi_generator/word_of_day_answer_1792693386966_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792693404/rawi_generator/word_of_day_closed_1792693386966_3.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-28T09:00:56.500+03:00",
+    "posted_media_id": "17999438760118754"
   },
   {
     "id": "word_of_day",
