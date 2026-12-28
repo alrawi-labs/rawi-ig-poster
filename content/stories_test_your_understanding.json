@@ -233,11 +233,13 @@
   {
     "id": "stories_test_your_understanding",
     "format": "story",
-    "state": "pending",
+    "state": "posted",
     "caption": "",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792929601/rawi_generator/stories_test_your_understanding_1792929599683.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-28T17:00:55.917+03:00",
+    "posted_media_id": "18040378658887168"
   },
   {
     "id": "stories_test_your_understanding",
