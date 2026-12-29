@@ -578,12 +578,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشحن بطاقة المترو 🚇\nTürkçe öğren: Metro kartına para yükleme\n\nمحادثة تركية يومية مترجمة، تتعلم منها الشحن ومعرفة الرصيد وعدد الرحلات:\n▪ Kartıma para yüklemek istiyorum = أريد شحن بطاقتي\n▪ Şu an ne kadar param var? = كم رصيدي الآن؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #المواصلات_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791826923/metro-kart-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364749/metro-kart-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-29T11:00:54.311+03:00",
+    "posted_media_id": "17903754957393223"
   },
   {
     "id": "conversation",
