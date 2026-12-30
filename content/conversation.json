@@ -590,12 +590,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشتري البهارات بالغرام 🌶️\nTürkçe öğren: Baharatçıda alışveriş\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن السعر وطلب الكمية وحساب المجموع:\n▪ İki yüz gram pul biber alayım = سآخذ مئتي غرام من الفلفل المجروش\n▪ Torbalara ayrı ayrı koyayım mı? = هل أضعها في أكياس منفصلة؟\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #التسوق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791832351/baharatci-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793363769/baharatci-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-30T12:01:00.636+03:00",
+    "posted_media_id": "18124460935785709"
   },
   {
     "id": "conversation",
