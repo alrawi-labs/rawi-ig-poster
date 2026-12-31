@@ -602,12 +602,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تشتري الهدايا التذكارية 🎁\nTürkçe öğren: Hediyelik eşya dükkanında\n\nمحادثة تركية يومية مترجمة، تتعلم منها السؤال عن الأسعار وحساب المجموع والتغليف:\n▪ Tanesi otuz lira = الواحد بثلاثين ليرة\n▪ Kırılmasın lütfen = لا تدعها تنكسر من فضلك\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #التسوق_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791835203/hediyelik-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793364449/hediyelik-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2026-12-31T14:00:57.665+03:00",
+    "posted_media_id": "18108142508180818"
   },
   {
     "id": "conversation",
