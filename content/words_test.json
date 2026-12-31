@@ -172,7 +172,7 @@
   },
   {
     "id": "words_test",
-    "state": "pending",
+    "state": "posted",
     "caption": "اختبار كلمات تركية 🇹🇷\n المستوى: B2\n الموضوع: المجتمع والعمل\n \n اختر المعنى الصحيح لكل كلمة، والإجابات في الشريحة الأخيرة ✅\n اكتب نتيجتك في التعليقات: كم إجابة صحيحة من 8؟ 👇\n \n #تعلم_التركية #اللغة_التركية #Türkçe #kelimetesti",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792755585/rawi_generator/words_test_cover_1792755581823_0.jpg",
@@ -185,7 +185,9 @@
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792755607/rawi_generator/words_test_question_1792755596672_2.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792755611/rawi_generator/words_test_question_1792755596672_3.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792755613/rawi_generator/words_test_answers_1792755596672_4.jpg"
-    ]
+    ],
+    "posted_at": "2026-12-31T20:00:57.549+03:00",
+    "posted_media_id": "18142676956655526"
   },
   {
     "id": "words_test",
