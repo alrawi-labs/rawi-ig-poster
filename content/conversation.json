@@ -626,12 +626,14 @@
   {
     "id": "conversation",
     "caption": "تعلّم التركية: كيف تتفق مع صديق على مكان اللقاء عبر الهاتف 📞\nTürkçe öğren: Arkadaşla telefonda buluşma noktası belirleme\n\nمحادثة تركية يومية مترجمة إلى العربية، تتعلم منها كيف تصف مكانك وتتعرف على صديقك في الزحام:\n▪ Alo, Mehmet, neredesin? = ألو، محمد، أين أنت؟\n▪ Ben saat kulesinin önündeyim. = أنا أمام برج الساعة.\n▪ Çiçekçinin yanında, mavi montlu adam benim. = بجانب محل الزهور، أنا الرجل صاحب السترة الزرقاء.\n\n📌 احفظ الفيديو وشاركه مع صديق يتعلم التركية. تابع @rawi.turkish للمزيد من المحادثات اليومية.\nKaydet ve Türkçe öğrenen bir arkadaşınla paylaş.\n\n#تعلم_التركية #TürkçeÖğren #LearnTurkish #GünlükTürkçe #الأصدقاء_بالتركية",
-    "state": "pending",
+    "state": "posted",
     "urls": [
       "https://res.cloudinary.com/diebwrrn3/video/upload/v1791889196/sokak-bulusma-01.mp4"
     ],
     "coverUrl": "https://res.cloudinary.com/diebwrrn3/image/upload/v1793365260/sokak-bulusma-01.png",
-    "format": "reels"
+    "format": "reels",
+    "posted_at": "2027-01-02T14:30:45.184+03:00",
+    "posted_media_id": "17923713027519484"
   },
   {
     "id": "conversation",
