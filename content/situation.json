@@ -45,12 +45,14 @@
   },
   {
     "id": "situation",
-    "state": "pending",
+    "state": "posted",
     "caption": "🗣️ هل تعرف كيف تتصرف؟ | المستوى A1\n \n جرّب نفسك في موقف حقيقي ستواجهه في تركيا 🇹🇷\n شاركنا جوابك في التعليقات 👇\n \n 💾 احفظ المنشور وراجعه لاحقاً\n \n #تعلم_التركية #اللغة_التركية #مواقف_تركية #تركي_للعرب",
     "urls": [
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792878595/rawi_generator/situation_cover_1792878591434_0.jpg",
       "https://res.cloudinary.com/adp7rvya/image/upload/v1792878598/rawi_generator/situation_answer_1792878591434_1.jpg"
-    ]
+    ],
+    "posted_at": "2027-01-02T09:00:50.061+03:00",
+    "posted_media_id": "18147754480722495"
   },
   {
     "id": "situation",
